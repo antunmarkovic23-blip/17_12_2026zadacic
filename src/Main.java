@@ -9,7 +9,7 @@ public class Main {
 
         String Unostekst = sc.nextLine();
 //
-        String[] rijeci = Unostekst.split(" ");
+        String[] rijeci = Unostekst.split(" +");
         String rezultat = "";
 
         for (int i = rijeci.length - 1; i >= 0; i--) {
