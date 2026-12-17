@@ -8,7 +8,7 @@ public class Main {
         System.out.println("Unesite neki tekst:");
 
         String Unostekst = sc.nextLine();
-
+//
         String[] rijeci = Unostekst.split(" ");
         String rezultat = "";
 
